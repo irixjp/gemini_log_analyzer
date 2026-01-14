@@ -1,0 +1,300 @@
+Dec 17 18:24:46 ip-10-33-11-97.us-west-2.compute.internal sshd-session[2453]: error: maximum authentication attempts exceeded for root from 124.244.190.211 port 33847 ssh2 [preauth]
+Dec 17 18:24:54 ip-10-33-11-97.us-west-2.compute.internal sshd-session[2455]: error: maximum authentication attempts exceeded for root from 124.244.190.211 port 33905 ssh2 [preauth]
+Dec 17 18:25:04 ip-10-33-11-97.us-west-2.compute.internal sshd-session[2459]: error: maximum authentication attempts exceeded for root from 124.244.190.211 port 33966 ssh2 [preauth]
+Dec 17 18:25:21 ip-10-33-11-97.us-west-2.compute.internal sshd-session[2463]: error: maximum authentication attempts exceeded for invalid user admin from 124.244.190.211 port 34081 ssh2 [preauth]
+Dec 17 18:25:31 ip-10-33-11-97.us-west-2.compute.internal sshd-session[2465]: error: maximum authentication attempts exceeded for invalid user admin from 124.244.190.211 port 34122 ssh2 [preauth]
+Dec 17 18:25:47 ip-10-33-11-97.us-west-2.compute.internal sshd-session[2474]: error: maximum authentication attempts exceeded for invalid user oracle from 124.244.190.211 port 34236 ssh2 [preauth]
+Dec 17 18:25:55 ip-10-33-11-97.us-west-2.compute.internal sshd-session[2477]: error: maximum authentication attempts exceeded for invalid user oracle from 124.244.190.211 port 34293 ssh2 [preauth]
+Dec 17 18:26:13 ip-10-33-11-97.us-west-2.compute.internal sshd-session[2481]: error: maximum authentication attempts exceeded for invalid user usuario from 124.244.190.211 port 34395 ssh2 [preauth]
+Dec 17 18:26:22 ip-10-33-11-97.us-west-2.compute.internal sshd-session[2483]: error: maximum authentication attempts exceeded for invalid user usuario from 124.244.190.211 port 34455 ssh2 [preauth]
+Dec 17 18:26:37 ip-10-33-11-97.us-west-2.compute.internal sshd-session[2489]: error: maximum authentication attempts exceeded for invalid user test from 124.244.190.211 port 34568 ssh2 [preauth]
+Dec 17 18:26:45 ip-10-33-11-97.us-west-2.compute.internal sshd-session[2491]: error: maximum authentication attempts exceeded for invalid user test from 124.244.190.211 port 34612 ssh2 [preauth]
+Dec 17 18:27:02 ip-10-33-11-97.us-west-2.compute.internal sshd-session[2495]: error: maximum authentication attempts exceeded for invalid user user from 124.244.190.211 port 34723 ssh2 [preauth]
+Dec 17 18:27:11 ip-10-33-11-97.us-west-2.compute.internal sshd-session[2497]: error: maximum authentication attempts exceeded for invalid user user from 124.244.190.211 port 34787 ssh2 [preauth]
+Dec 17 18:27:29 ip-10-33-11-97.us-west-2.compute.internal sshd-session[2502]: error: maximum authentication attempts exceeded for invalid user ftpuser from 124.244.190.211 port 34897 ssh2 [preauth]
+Dec 17 18:27:39 ip-10-33-11-97.us-west-2.compute.internal sshd-session[2506]: error: maximum authentication attempts exceeded for invalid user ftpuser from 124.244.190.211 port 34955 ssh2 [preauth]
+Dec 17 18:27:59 ip-10-33-11-97.us-west-2.compute.internal sshd-session[2510]: error: maximum authentication attempts exceeded for invalid user test1 from 124.244.190.211 port 35088 ssh2 [preauth]
+Dec 17 18:28:08 ip-10-33-11-97.us-west-2.compute.internal sshd-session[2512]: error: maximum authentication attempts exceeded for invalid user test1 from 124.244.190.211 port 35158 ssh2 [preauth]
+Dec 17 18:28:28 ip-10-33-11-97.us-west-2.compute.internal sshd-session[2516]: error: maximum authentication attempts exceeded for invalid user test2 from 124.244.190.211 port 35273 ssh2 [preauth]
+Dec 17 18:28:35 ip-10-33-11-97.us-west-2.compute.internal sshd-session[2520]: error: maximum authentication attempts exceeded for invalid user test2 from 124.244.190.211 port 35326 ssh2 [preauth]
+Dec 17 18:28:55 ip-10-33-11-97.us-west-2.compute.internal sshd-session[2524]: error: maximum authentication attempts exceeded for invalid user ubuntu from 124.244.190.211 port 35451 ssh2 [preauth]
+Dec 17 18:29:03 ip-10-33-11-97.us-west-2.compute.internal sshd-session[2526]: error: maximum authentication attempts exceeded for invalid user ubuntu from 124.244.190.211 port 35509 ssh2 [preauth]
+Dec 17 18:39:15 ip-10-33-11-97.us-west-2.compute.internal sshd-session[2579]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 18 20:03:01 ip-10-33-11-97.us-west-2.compute.internal sshd-session[8233]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 18 21:54:22 ip-10-33-11-97.us-west-2.compute.internal sshd-session[8628]: error: maximum authentication attempts exceeded for root from 182.212.206.226 port 52620 ssh2 [preauth]
+Dec 18 21:54:25 ip-10-33-11-97.us-west-2.compute.internal sshd-session[8630]: error: maximum authentication attempts exceeded for root from 182.212.206.226 port 52924 ssh2 [preauth]
+Dec 18 21:54:28 ip-10-33-11-97.us-west-2.compute.internal sshd-session[8632]: error: maximum authentication attempts exceeded for root from 182.212.206.226 port 53130 ssh2 [preauth]
+Dec 18 21:54:33 ip-10-33-11-97.us-west-2.compute.internal sshd-session[8636]: error: maximum authentication attempts exceeded for invalid user admin from 182.212.206.226 port 53490 ssh2 [preauth]
+Dec 18 21:54:36 ip-10-33-11-97.us-west-2.compute.internal sshd-session[8638]: error: maximum authentication attempts exceeded for invalid user admin from 182.212.206.226 port 53732 ssh2 [preauth]
+Dec 18 21:54:43 ip-10-33-11-97.us-west-2.compute.internal sshd-session[8642]: error: maximum authentication attempts exceeded for invalid user oracle from 182.212.206.226 port 54196 ssh2 [preauth]
+Dec 18 21:54:45 ip-10-33-11-97.us-west-2.compute.internal sshd-session[8644]: error: maximum authentication attempts exceeded for invalid user oracle from 182.212.206.226 port 54464 ssh2 [preauth]
+Dec 18 21:54:50 ip-10-33-11-97.us-west-2.compute.internal sshd-session[8648]: error: maximum authentication attempts exceeded for invalid user usuario from 182.212.206.226 port 54804 ssh2 [preauth]
+Dec 18 21:54:53 ip-10-33-11-97.us-west-2.compute.internal sshd-session[8650]: error: maximum authentication attempts exceeded for invalid user usuario from 182.212.206.226 port 55054 ssh2 [preauth]
+Dec 18 21:54:58 ip-10-33-11-97.us-west-2.compute.internal sshd-session[8654]: error: maximum authentication attempts exceeded for invalid user test from 182.212.206.226 port 55446 ssh2 [preauth]
+Dec 18 21:55:01 ip-10-33-11-97.us-west-2.compute.internal sshd-session[8656]: error: maximum authentication attempts exceeded for invalid user test from 182.212.206.226 port 55708 ssh2 [preauth]
+Dec 19 00:51:59 ip-10-33-11-97.us-west-2.compute.internal sshd-session[9277]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 19 05:23:28 ip-10-33-11-97.us-west-2.compute.internal sshd-session[10536]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 20 14:37:24 ip-10-33-11-97.us-west-2.compute.internal sshd-session[18118]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 20 23:56:17 ip-10-33-11-97.us-west-2.compute.internal sshd-session[20218]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 22 05:41:58 ip-10-33-11-97.us-west-2.compute.internal sshd-session[26812]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 22 05:59:46 ip-10-33-11-97.us-west-2.compute.internal sshd-session[26889]: error: maximum authentication attempts exceeded for root from 121.146.70.26 port 38080 ssh2 [preauth]
+Dec 22 06:00:04 ip-10-33-11-97.us-west-2.compute.internal sshd-session[26891]: error: maximum authentication attempts exceeded for root from 121.146.70.26 port 38512 ssh2 [preauth]
+Dec 22 06:00:23 ip-10-33-11-97.us-west-2.compute.internal sshd-session[26895]: error: maximum authentication attempts exceeded for root from 121.146.70.26 port 38958 ssh2 [preauth]
+Dec 22 06:00:51 ip-10-33-11-97.us-west-2.compute.internal sshd-session[26899]: error: maximum authentication attempts exceeded for invalid user admin from 121.146.70.26 port 39720 ssh2 [preauth]
+Dec 22 06:01:10 ip-10-33-11-97.us-west-2.compute.internal sshd-session[26903]: error: maximum authentication attempts exceeded for invalid user admin from 121.146.70.26 port 40182 ssh2 [preauth]
+Dec 22 06:01:41 ip-10-33-11-97.us-west-2.compute.internal sshd-session[26918]: error: maximum authentication attempts exceeded for invalid user oracle from 121.146.70.26 port 40972 ssh2 [preauth]
+Dec 22 06:02:00 ip-10-33-11-97.us-west-2.compute.internal sshd-session[26920]: error: maximum authentication attempts exceeded for invalid user oracle from 121.146.70.26 port 41390 ssh2 [preauth]
+Dec 22 06:02:30 ip-10-33-11-97.us-west-2.compute.internal sshd-session[26926]: error: maximum authentication attempts exceeded for invalid user usuario from 121.146.70.26 port 42120 ssh2 [preauth]
+Dec 22 06:02:46 ip-10-33-11-97.us-west-2.compute.internal sshd-session[26928]: error: maximum authentication attempts exceeded for invalid user usuario from 121.146.70.26 port 42574 ssh2 [preauth]
+Dec 22 06:03:15 ip-10-33-11-97.us-west-2.compute.internal sshd-session[26936]: error: maximum authentication attempts exceeded for invalid user test from 121.146.70.26 port 43286 ssh2 [preauth]
+Dec 22 06:03:33 ip-10-33-11-97.us-west-2.compute.internal sshd-session[26938]: error: maximum authentication attempts exceeded for invalid user test from 121.146.70.26 port 43740 ssh2 [preauth]
+Dec 22 06:04:03 ip-10-33-11-97.us-west-2.compute.internal sshd-session[26942]: error: maximum authentication attempts exceeded for invalid user user from 121.146.70.26 port 44528 ssh2 [preauth]
+Dec 22 06:04:21 ip-10-33-11-97.us-west-2.compute.internal sshd-session[26946]: error: maximum authentication attempts exceeded for invalid user user from 121.146.70.26 port 44970 ssh2 [preauth]
+Dec 22 06:04:53 ip-10-33-11-97.us-west-2.compute.internal sshd-session[26953]: error: maximum authentication attempts exceeded for invalid user ftpuser from 121.146.70.26 port 45846 ssh2 [preauth]
+Dec 22 06:05:07 ip-10-33-11-97.us-west-2.compute.internal sshd-session[26957]: error: maximum authentication attempts exceeded for invalid user ftpuser from 121.146.70.26 port 46220 ssh2 [preauth]
+Dec 22 06:05:35 ip-10-33-11-97.us-west-2.compute.internal sshd-session[26961]: error: maximum authentication attempts exceeded for invalid user test1 from 121.146.70.26 port 46918 ssh2 [preauth]
+Dec 22 06:05:50 ip-10-33-11-97.us-west-2.compute.internal sshd-session[26964]: error: maximum authentication attempts exceeded for invalid user test1 from 121.146.70.26 port 47306 ssh2 [preauth]
+Dec 22 06:06:20 ip-10-33-11-97.us-west-2.compute.internal sshd-session[26970]: error: maximum authentication attempts exceeded for invalid user test2 from 121.146.70.26 port 47970 ssh2 [preauth]
+Dec 22 06:06:34 ip-10-33-11-97.us-west-2.compute.internal sshd-session[26972]: error: maximum authentication attempts exceeded for invalid user test2 from 121.146.70.26 port 48448 ssh2 [preauth]
+Dec 22 06:06:58 ip-10-33-11-97.us-west-2.compute.internal sshd-session[26976]: error: maximum authentication attempts exceeded for invalid user ubuntu from 121.146.70.26 port 49038 ssh2 [preauth]
+Dec 22 06:07:12 ip-10-33-11-97.us-west-2.compute.internal sshd-session[26980]: error: maximum authentication attempts exceeded for invalid user ubuntu from 121.146.70.26 port 49400 ssh2 [preauth]
+Dec 22 19:24:44 ip-10-33-11-97.us-west-2.compute.internal sshd-session[29949]: error: kex_protocol_error: type 20 seq 2 [preauth]
+Dec 22 19:24:44 ip-10-33-11-97.us-west-2.compute.internal sshd-session[29949]: error: kex_protocol_error: type 30 seq 3 [preauth]
+Dec 22 19:24:45 ip-10-33-11-97.us-west-2.compute.internal sshd-session[29949]: error: kex_protocol_error: type 20 seq 4 [preauth]
+Dec 22 19:24:45 ip-10-33-11-97.us-west-2.compute.internal sshd-session[29949]: error: kex_protocol_error: type 30 seq 5 [preauth]
+Dec 22 19:24:47 ip-10-33-11-97.us-west-2.compute.internal sshd-session[29949]: error: kex_protocol_error: type 20 seq 6 [preauth]
+Dec 22 19:24:47 ip-10-33-11-97.us-west-2.compute.internal sshd-session[29949]: error: kex_protocol_error: type 30 seq 7 [preauth]
+Dec 22 22:47:21 ip-10-33-11-97.us-west-2.compute.internal sshd-session[30669]: fatal: userauth_pubkey: parse publickey packet: incomplete message [preauth]
+Dec 23 04:30:36 ip-10-33-11-97.us-west-2.compute.internal sshd-session[31964]: error: send_error: write: Broken pipe
+Dec 23 07:10:45 ip-10-33-11-97.us-west-2.compute.internal sshd-session[32530]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 23 07:11:45 ip-10-33-11-97.us-west-2.compute.internal sshd-session[32534]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 23 09:01:34 ip-10-33-11-97.us-west-2.compute.internal sshd-session[32938]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 23 11:00:15 ip-10-33-11-97.us-west-2.compute.internal sshd-session[33363]: error: Protocol major versions differ: 2 vs. 1
+Dec 23 11:00:15 ip-10-33-11-97.us-west-2.compute.internal sshd-session[33367]: error: Protocol major versions differ: 2 vs. 1
+Dec 23 15:52:28 ip-10-33-11-97.us-west-2.compute.internal sshd-session[34429]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 23 16:02:21 ip-10-33-11-97.us-west-2.compute.internal sshd-session[34489]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 23 19:37:43 ip-10-33-11-97.us-west-2.compute.internal sshd-session[35287]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 23 19:53:10 ip-10-33-11-97.us-west-2.compute.internal sshd-session[35339]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 23 22:45:45 ip-10-33-11-97.us-west-2.compute.internal sshd-session[35963]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 23 22:50:02 ip-10-33-11-97.us-west-2.compute.internal sshd-session[36002]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 23 22:50:14 ip-10-33-11-97.us-west-2.compute.internal sshd-session[36005]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 23 23:13:03 ip-10-33-11-97.us-west-2.compute.internal systemd[1]: Failed to start dnf-makecache.service - dnf makecache.
+Dec 24 03:05:03 ip-10-33-11-97.us-west-2.compute.internal systemd[1]: Failed to start dnf-makecache.service - dnf makecache.
+Dec 24 03:37:29 ip-10-33-11-97.us-west-2.compute.internal sshd-session[37102]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 25 07:28:03 ip-10-33-11-97.us-west-2.compute.internal sshd-session[44401]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 25 16:48:11 ip-10-33-11-97.us-west-2.compute.internal sshd-session[46482]: error: maximum authentication attempts exceeded for root from 45.15.226.44 port 58682 ssh2 [preauth]
+Dec 25 16:48:15 ip-10-33-11-97.us-west-2.compute.internal sshd-session[46484]: error: maximum authentication attempts exceeded for root from 45.15.226.44 port 34222 ssh2 [preauth]
+Dec 25 16:48:18 ip-10-33-11-97.us-west-2.compute.internal sshd-session[46486]: error: maximum authentication attempts exceeded for root from 45.15.226.44 port 36626 ssh2 [preauth]
+Dec 25 16:48:25 ip-10-33-11-97.us-west-2.compute.internal sshd-session[46490]: error: maximum authentication attempts exceeded for invalid user admin from 45.15.226.44 port 40170 ssh2 [preauth]
+Dec 25 16:48:28 ip-10-33-11-97.us-west-2.compute.internal sshd-session[46492]: error: maximum authentication attempts exceeded for invalid user admin from 45.15.226.44 port 44378 ssh2 [preauth]
+Dec 25 16:48:35 ip-10-33-11-97.us-west-2.compute.internal sshd-session[46496]: error: maximum authentication attempts exceeded for invalid user oracle from 45.15.226.44 port 49306 ssh2 [preauth]
+Dec 25 16:48:39 ip-10-33-11-97.us-west-2.compute.internal sshd-session[46498]: error: maximum authentication attempts exceeded for invalid user oracle from 45.15.226.44 port 51338 ssh2 [preauth]
+Dec 25 16:48:46 ip-10-33-11-97.us-west-2.compute.internal sshd-session[46502]: error: maximum authentication attempts exceeded for invalid user usuario from 45.15.226.44 port 56912 ssh2 [preauth]
+Dec 25 16:48:50 ip-10-33-11-97.us-west-2.compute.internal sshd-session[46504]: error: maximum authentication attempts exceeded for invalid user usuario from 45.15.226.44 port 60424 ssh2 [preauth]
+Dec 25 16:48:57 ip-10-33-11-97.us-west-2.compute.internal sshd-session[46510]: error: maximum authentication attempts exceeded for invalid user test from 45.15.226.44 port 38526 ssh2 [preauth]
+Dec 25 16:49:01 ip-10-33-11-97.us-west-2.compute.internal sshd-session[46512]: error: maximum authentication attempts exceeded for invalid user test from 45.15.226.44 port 42254 ssh2 [preauth]
+Dec 25 16:49:07 ip-10-33-11-97.us-west-2.compute.internal sshd-session[46516]: error: maximum authentication attempts exceeded for invalid user user from 45.15.226.44 port 47308 ssh2 [preauth]
+Dec 25 16:49:11 ip-10-33-11-97.us-west-2.compute.internal sshd-session[46518]: error: maximum authentication attempts exceeded for invalid user user from 45.15.226.44 port 49690 ssh2 [preauth]
+Dec 25 16:49:18 ip-10-33-11-97.us-west-2.compute.internal sshd-session[46522]: error: maximum authentication attempts exceeded for invalid user ftpuser from 45.15.226.44 port 56278 ssh2 [preauth]
+Dec 25 16:49:21 ip-10-33-11-97.us-west-2.compute.internal sshd-session[46524]: error: maximum authentication attempts exceeded for invalid user ftpuser from 45.15.226.44 port 59502 ssh2 [preauth]
+Dec 25 16:49:28 ip-10-33-11-97.us-west-2.compute.internal sshd-session[46528]: error: maximum authentication attempts exceeded for invalid user test1 from 45.15.226.44 port 37980 ssh2 [preauth]
+Dec 25 16:49:32 ip-10-33-11-97.us-west-2.compute.internal sshd-session[46530]: error: maximum authentication attempts exceeded for invalid user test1 from 45.15.226.44 port 41362 ssh2 [preauth]
+Dec 25 16:49:38 ip-10-33-11-97.us-west-2.compute.internal sshd-session[46534]: error: maximum authentication attempts exceeded for invalid user test2 from 45.15.226.44 port 48638 ssh2 [preauth]
+Dec 25 16:49:41 ip-10-33-11-97.us-west-2.compute.internal sshd-session[46536]: error: maximum authentication attempts exceeded for invalid user test2 from 45.15.226.44 port 51482 ssh2 [preauth]
+Dec 25 16:49:48 ip-10-33-11-97.us-west-2.compute.internal sshd-session[46541]: error: maximum authentication attempts exceeded for invalid user ubuntu from 45.15.226.44 port 58160 ssh2 [preauth]
+Dec 25 16:49:52 ip-10-33-11-97.us-west-2.compute.internal sshd-session[46543]: error: maximum authentication attempts exceeded for invalid user ubuntu from 45.15.226.44 port 33010 ssh2 [preauth]
+Dec 26 03:51:39 ip-10-33-11-97.us-west-2.compute.internal sshd-session[48988]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 26 06:23:04 ip-10-33-11-97.us-west-2.compute.internal sshd-session[49540]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 26 06:23:21 ip-10-33-11-97.us-west-2.compute.internal sshd-session[49543]: fatal: userauth_pubkey: parse publickey packet: incomplete message [preauth]
+Dec 26 07:56:58 ip-10-33-11-97.us-west-2.compute.internal sshd-session[49876]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 26 09:47:46 ip-10-33-11-97.us-west-2.compute.internal sshd-session[50283]: error: send_error: write: Broken pipe
+Dec 26 12:44:03 ip-10-33-11-97.us-west-2.compute.internal sshd-session[50944]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 26 16:55:39 ip-10-33-11-97.us-west-2.compute.internal sshd-session[51893]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 27 01:02:26 ip-10-33-11-97.us-west-2.compute.internal sshd-session[53655]: error: maximum authentication attempts exceeded for root from 62.169.238.187 port 42006 ssh2 [preauth]
+Dec 27 01:02:30 ip-10-33-11-97.us-west-2.compute.internal sshd-session[53658]: error: maximum authentication attempts exceeded for root from 62.169.238.187 port 44664 ssh2 [preauth]
+Dec 27 01:02:33 ip-10-33-11-97.us-west-2.compute.internal sshd-session[53660]: error: maximum authentication attempts exceeded for root from 62.169.238.187 port 44672 ssh2 [preauth]
+Dec 27 01:02:39 ip-10-33-11-97.us-west-2.compute.internal sshd-session[53664]: error: maximum authentication attempts exceeded for invalid user admin from 62.169.238.187 port 42880 ssh2 [preauth]
+Dec 27 01:02:42 ip-10-33-11-97.us-west-2.compute.internal sshd-session[53666]: error: maximum authentication attempts exceeded for invalid user admin from 62.169.238.187 port 42894 ssh2 [preauth]
+Dec 27 01:02:49 ip-10-33-11-97.us-west-2.compute.internal sshd-session[53670]: error: maximum authentication attempts exceeded for invalid user oracle from 62.169.238.187 port 41942 ssh2 [preauth]
+Dec 27 01:02:52 ip-10-33-11-97.us-west-2.compute.internal sshd-session[53674]: error: maximum authentication attempts exceeded for invalid user oracle from 62.169.238.187 port 41948 ssh2 [preauth]
+Dec 27 01:02:58 ip-10-33-11-97.us-west-2.compute.internal sshd-session[53678]: error: maximum authentication attempts exceeded for invalid user usuario from 62.169.238.187 port 40430 ssh2 [preauth]
+Dec 27 01:03:02 ip-10-33-11-97.us-west-2.compute.internal sshd-session[53680]: error: maximum authentication attempts exceeded for invalid user usuario from 62.169.238.187 port 40440 ssh2 [preauth]
+Dec 27 01:03:07 ip-10-33-11-97.us-west-2.compute.internal sshd-session[53684]: error: maximum authentication attempts exceeded for invalid user test from 62.169.238.187 port 40946 ssh2 [preauth]
+Dec 27 01:03:11 ip-10-33-11-97.us-west-2.compute.internal sshd-session[53686]: error: maximum authentication attempts exceeded for invalid user test from 62.169.238.187 port 40950 ssh2 [preauth]
+Dec 27 01:03:17 ip-10-33-11-97.us-west-2.compute.internal sshd-session[53690]: error: maximum authentication attempts exceeded for invalid user user from 62.169.238.187 port 40974 ssh2 [preauth]
+Dec 27 01:03:20 ip-10-33-11-97.us-west-2.compute.internal sshd-session[53692]: error: maximum authentication attempts exceeded for invalid user user from 62.169.238.187 port 59548 ssh2 [preauth]
+Dec 27 01:03:27 ip-10-33-11-97.us-west-2.compute.internal sshd-session[53696]: error: maximum authentication attempts exceeded for invalid user ftpuser from 62.169.238.187 port 59578 ssh2 [preauth]
+Dec 27 01:03:30 ip-10-33-11-97.us-west-2.compute.internal sshd-session[53698]: error: maximum authentication attempts exceeded for invalid user ftpuser from 62.169.238.187 port 53346 ssh2 [preauth]
+Dec 27 01:03:37 ip-10-33-11-97.us-west-2.compute.internal sshd-session[53702]: error: maximum authentication attempts exceeded for invalid user test1 from 62.169.238.187 port 53362 ssh2 [preauth]
+Dec 27 01:03:40 ip-10-33-11-97.us-west-2.compute.internal sshd-session[53704]: error: maximum authentication attempts exceeded for invalid user test1 from 62.169.238.187 port 59776 ssh2 [preauth]
+Dec 27 01:03:46 ip-10-33-11-97.us-west-2.compute.internal sshd-session[53708]: error: maximum authentication attempts exceeded for invalid user test2 from 62.169.238.187 port 59794 ssh2 [preauth]
+Dec 27 01:03:50 ip-10-33-11-97.us-west-2.compute.internal sshd-session[53710]: error: maximum authentication attempts exceeded for invalid user test2 from 62.169.238.187 port 52376 ssh2 [preauth]
+Dec 27 01:03:56 ip-10-33-11-97.us-west-2.compute.internal sshd-session[53716]: error: maximum authentication attempts exceeded for invalid user ubuntu from 62.169.238.187 port 52386 ssh2 [preauth]
+Dec 27 01:03:59 ip-10-33-11-97.us-west-2.compute.internal sshd-session[53718]: error: maximum authentication attempts exceeded for invalid user ubuntu from 62.169.238.187 port 41972 ssh2 [preauth]
+Dec 28 16:37:17 ip-10-33-11-97.us-west-2.compute.internal sshd-session[63318]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 28 18:57:08 ip-10-33-11-97.us-west-2.compute.internal sshd-session[63820]: fatal: userauth_pubkey: parse publickey packet: incomplete message [preauth]
+Dec 28 21:33:31 ip-10-33-11-97.us-west-2.compute.internal sshd-session[64615]: fatal: userauth_pubkey: parse publickey packet: incomplete message [preauth]
+Dec 29 02:54:09 ip-10-33-11-97.us-west-2.compute.internal sshd-session[65786]: fatal: userauth_pubkey: parse publickey packet: incomplete message [preauth]
+Dec 29 17:06:27 ip-10-33-11-97.us-west-2.compute.internal sshd-session[68902]: error: Protocol major versions differ: 2 vs. 1
+Dec 29 17:06:27 ip-10-33-11-97.us-west-2.compute.internal sshd-session[68903]: error: Protocol major versions differ: 2 vs. 1
+Dec 29 17:06:30 ip-10-33-11-97.us-west-2.compute.internal sshd-session[68908]: error: kex_protocol_error: type 30 seq 1 [preauth]
+Dec 29 17:06:32 ip-10-33-11-97.us-west-2.compute.internal sshd-session[68914]: error: kex_protocol_error: type 30 seq 1 [preauth]
+Dec 30 00:32:16 ip-10-33-11-97.us-west-2.compute.internal sshd-session[70507]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 30 11:48:47 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73386]: error: maximum authentication attempts exceeded for root from 223.122.203.39 port 50878 ssh2 [preauth]
+Dec 30 11:48:52 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73390]: error: maximum authentication attempts exceeded for root from 223.122.203.39 port 50882 ssh2 [preauth]
+Dec 30 11:48:56 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73392]: error: maximum authentication attempts exceeded for root from 223.122.203.39 port 45864 ssh2 [preauth]
+Dec 30 11:49:02 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73396]: error: maximum authentication attempts exceeded for invalid user admin from 223.122.203.39 port 36890 ssh2 [preauth]
+Dec 30 11:49:06 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73398]: error: maximum authentication attempts exceeded for invalid user admin from 223.122.203.39 port 36894 ssh2 [preauth]
+Dec 30 11:49:12 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73402]: error: maximum authentication attempts exceeded for invalid user oracle from 223.122.203.39 port 41736 ssh2 [preauth]
+Dec 30 11:49:15 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73404]: error: maximum authentication attempts exceeded for invalid user oracle from 223.122.203.39 port 41738 ssh2 [preauth]
+Dec 30 11:49:28 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73408]: error: maximum authentication attempts exceeded for invalid user usuario from 223.122.203.39 port 42090 ssh2 [preauth]
+Dec 30 11:49:33 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73410]: error: maximum authentication attempts exceeded for invalid user usuario from 223.122.203.39 port 51868 ssh2 [preauth]
+Dec 30 11:49:40 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73414]: error: maximum authentication attempts exceeded for invalid user test from 223.122.203.39 port 51878 ssh2 [preauth]
+Dec 30 11:49:44 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73416]: error: maximum authentication attempts exceeded for invalid user test from 223.122.203.39 port 58844 ssh2 [preauth]
+Dec 30 11:49:51 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73422]: error: maximum authentication attempts exceeded for invalid user user from 223.122.203.39 port 33296 ssh2 [preauth]
+Dec 30 11:49:59 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73424]: error: maximum authentication attempts exceeded for invalid user user from 223.122.203.39 port 33304 ssh2 [preauth]
+Dec 30 11:50:09 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73428]: error: maximum authentication attempts exceeded for invalid user ftpuser from 223.122.203.39 port 60766 ssh2 [preauth]
+Dec 30 11:50:13 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73430]: error: maximum authentication attempts exceeded for invalid user ftpuser from 223.122.203.39 port 39404 ssh2 [preauth]
+Dec 30 11:50:25 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73434]: error: maximum authentication attempts exceeded for invalid user test1 from 223.122.203.39 port 41468 ssh2 [preauth]
+Dec 30 11:50:31 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73436]: error: maximum authentication attempts exceeded for invalid user test1 from 223.122.203.39 port 41470 ssh2 [preauth]
+Dec 30 11:50:43 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73441]: error: maximum authentication attempts exceeded for invalid user test2 from 223.122.203.39 port 37770 ssh2 [preauth]
+Dec 30 11:50:45 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73443]: error: maximum authentication attempts exceeded for invalid user test2 from 223.122.203.39 port 37772 ssh2 [preauth]
+Dec 30 11:50:56 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73449]: error: maximum authentication attempts exceeded for invalid user ubuntu from 223.122.203.39 port 34752 ssh2 [preauth]
+Dec 30 11:51:00 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73451]: error: maximum authentication attempts exceeded for invalid user ubuntu from 223.122.203.39 port 34758 ssh2 [preauth]
+Dec 30 13:21:28 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73788]: error: maximum authentication attempts exceeded for root from 223.122.203.39 port 53934 ssh2 [preauth]
+Dec 30 13:21:31 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73790]: error: maximum authentication attempts exceeded for root from 223.122.203.39 port 39650 ssh2 [preauth]
+Dec 30 13:21:42 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73792]: error: maximum authentication attempts exceeded for root from 223.122.203.39 port 39656 ssh2 [preauth]
+Dec 30 13:21:52 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73796]: error: maximum authentication attempts exceeded for invalid user admin from 223.122.203.39 port 36668 ssh2 [preauth]
+Dec 30 13:22:03 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73800]: error: maximum authentication attempts exceeded for invalid user admin from 223.122.203.39 port 56864 ssh2 [preauth]
+Dec 30 13:22:16 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73804]: error: maximum authentication attempts exceeded for invalid user oracle from 223.122.203.39 port 48834 ssh2 [preauth]
+Dec 30 13:22:21 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73806]: error: maximum authentication attempts exceeded for invalid user oracle from 223.122.203.39 port 48846 ssh2 [preauth]
+Dec 30 13:22:36 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73811]: error: maximum authentication attempts exceeded for invalid user usuario from 223.122.203.39 port 55692 ssh2 [preauth]
+Dec 30 13:22:46 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73813]: error: maximum authentication attempts exceeded for invalid user usuario from 223.122.203.39 port 55700 ssh2 [preauth]
+Dec 30 13:22:57 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73819]: error: maximum authentication attempts exceeded for invalid user test from 223.122.203.39 port 57062 ssh2 [preauth]
+Dec 30 13:23:00 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73832]: error: maximum authentication attempts exceeded for invalid user test from 223.122.203.39 port 60522 ssh2 [preauth]
+Dec 30 13:23:11 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73836]: error: maximum authentication attempts exceeded for invalid user user from 223.122.203.39 port 60534 ssh2 [preauth]
+Dec 30 13:23:17 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73840]: error: maximum authentication attempts exceeded for invalid user user from 223.122.203.39 port 58336 ssh2 [preauth]
+Dec 30 13:23:31 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73844]: error: maximum authentication attempts exceeded for invalid user ftpuser from 223.122.203.39 port 38588 ssh2 [preauth]
+Dec 30 13:23:34 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73846]: error: maximum authentication attempts exceeded for invalid user ftpuser from 223.122.203.39 port 35490 ssh2 [preauth]
+Dec 30 13:23:44 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73850]: error: maximum authentication attempts exceeded for invalid user test1 from 223.122.203.39 port 35576 ssh2 [preauth]
+Dec 30 13:23:53 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73852]: error: maximum authentication attempts exceeded for invalid user test1 from 223.122.203.39 port 35588 ssh2 [preauth]
+Dec 30 13:24:01 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73858]: error: maximum authentication attempts exceeded for invalid user test2 from 223.122.203.39 port 47798 ssh2 [preauth]
+Dec 30 13:24:04 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73860]: error: maximum authentication attempts exceeded for invalid user test2 from 223.122.203.39 port 56648 ssh2 [preauth]
+Dec 30 13:24:17 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73865]: error: maximum authentication attempts exceeded for invalid user ubuntu from 223.122.203.39 port 32862 ssh2 [preauth]
+Dec 30 13:24:23 ip-10-33-11-97.us-west-2.compute.internal sshd-session[73867]: error: maximum authentication attempts exceeded for invalid user ubuntu from 223.122.203.39 port 32866 ssh2 [preauth]
+Dec 30 14:12:04 ip-10-33-11-97.us-west-2.compute.internal sshd-session[74039]: error: Protocol major versions differ: 2 vs. 1
+Dec 30 19:38:48 ip-10-33-11-97.us-west-2.compute.internal sshd-session[75249]: error: kex_exchange_identification: read: Connection reset by peer
+Dec 31 22:51:30 ip-10-33-11-97.us-west-2.compute.internal sshd-session[81192]: error: kex_exchange_identification: read: Connection reset by peer
+Jan 01 11:38:08 ip-10-33-11-97.us-west-2.compute.internal sshd-session[84924]: error: kex_exchange_identification: read: Connection reset by peer
+Jan 02 18:03:03 ip-10-33-11-97.us-west-2.compute.internal sshd-session[92807]: error: kex_exchange_identification: read: Connection reset by peer
+Jan 02 21:53:06 ip-10-33-11-97.us-west-2.compute.internal sshd-session[93617]: error: kex_exchange_identification: read: Connection reset by peer
+Jan 02 22:56:52 ip-10-33-11-97.us-west-2.compute.internal sshd-session[93846]: error: kex_exchange_identification: read: Connection reset by peer
+Jan 03 16:08:58 ip-10-33-11-97.us-west-2.compute.internal sshd-session[98510]: error: kex_exchange_identification: read: Connection reset by peer
+Jan 04 19:26:48 ip-10-33-11-97.us-west-2.compute.internal sshd-session[104537]: error: kex_exchange_identification: read: Connection reset by peer
+Jan 04 19:53:07 ip-10-33-11-97.us-west-2.compute.internal sshd-session[104660]: error: kex_exchange_identification: read: Connection reset by peer
+Jan 05 03:05:21 ip-10-33-11-97.us-west-2.compute.internal sshd-session[106304]: error: kex_exchange_identification: read: Connection reset by peer
+Jan 05 17:05:54 ip-10-33-11-97.us-west-2.compute.internal systemd[1]: Failed to start dnf-makecache.service - dnf makecache.
+Jan 05 20:30:48 ip-10-33-11-97.us-west-2.compute.internal sshd-session[110122]: fatal: userauth_pubkey: parse publickey packet: incomplete message [preauth]
+Jan 05 21:16:55 ip-10-33-11-97.us-west-2.compute.internal systemd[1]: Failed to start dnf-makecache.service - dnf makecache.
+Jan 05 22:21:30 ip-10-33-11-97.us-west-2.compute.internal sshd-session[110500]: error: maximum authentication attempts exceeded for root from 98.191.229.175 port 55238 ssh2 [preauth]
+Jan 05 22:21:31 ip-10-33-11-97.us-west-2.compute.internal sshd-session[110502]: error: maximum authentication attempts exceeded for root from 98.191.229.175 port 55612 ssh2 [preauth]
+Jan 05 22:21:33 ip-10-33-11-97.us-west-2.compute.internal sshd-session[110504]: error: maximum authentication attempts exceeded for root from 98.191.229.175 port 55928 ssh2 [preauth]
+Jan 05 22:21:35 ip-10-33-11-97.us-west-2.compute.internal sshd-session[110508]: error: maximum authentication attempts exceeded for invalid user admin from 98.191.229.175 port 56844 ssh2 [preauth]
+Jan 05 22:21:37 ip-10-33-11-97.us-west-2.compute.internal sshd-session[110510]: error: maximum authentication attempts exceeded for invalid user admin from 98.191.229.175 port 57314 ssh2 [preauth]
+Jan 05 22:21:39 ip-10-33-11-97.us-west-2.compute.internal sshd-session[110514]: error: maximum authentication attempts exceeded for invalid user oracle from 98.191.229.175 port 58016 ssh2 [preauth]
+Jan 05 22:21:40 ip-10-33-11-97.us-west-2.compute.internal sshd-session[110516]: error: maximum authentication attempts exceeded for invalid user oracle from 98.191.229.175 port 58328 ssh2 [preauth]
+Jan 05 22:21:44 ip-10-33-11-97.us-west-2.compute.internal sshd-session[110520]: error: maximum authentication attempts exceeded for invalid user usuario from 98.191.229.175 port 59110 ssh2 [preauth]
+Jan 05 22:21:45 ip-10-33-11-97.us-west-2.compute.internal sshd-session[110522]: error: maximum authentication attempts exceeded for invalid user usuario from 98.191.229.175 port 59796 ssh2 [preauth]
+Jan 05 22:21:48 ip-10-33-11-97.us-west-2.compute.internal sshd-session[110526]: error: maximum authentication attempts exceeded for invalid user test from 98.191.229.175 port 60694 ssh2 [preauth]
+Jan 05 22:21:50 ip-10-33-11-97.us-west-2.compute.internal sshd-session[110528]: error: maximum authentication attempts exceeded for invalid user test from 98.191.229.175 port 32856 ssh2 [preauth]
+Jan 05 22:21:51 ip-10-33-11-97.us-west-2.compute.internal sshd-session[110532]: error: maximum authentication attempts exceeded for invalid user user from 98.191.229.175 port 33452 ssh2 [preauth]
+Jan 05 22:21:54 ip-10-33-11-97.us-west-2.compute.internal sshd-session[110535]: error: maximum authentication attempts exceeded for invalid user user from 98.191.229.175 port 33806 ssh2 [preauth]
+Jan 05 22:21:59 ip-10-33-11-97.us-west-2.compute.internal sshd-session[110539]: error: maximum authentication attempts exceeded for invalid user ftpuser from 98.191.229.175 port 34970 ssh2 [preauth]
+Jan 05 22:22:01 ip-10-33-11-97.us-west-2.compute.internal sshd-session[110541]: error: maximum authentication attempts exceeded for invalid user ftpuser from 98.191.229.175 port 35724 ssh2 [preauth]
+Jan 05 22:22:03 ip-10-33-11-97.us-west-2.compute.internal sshd-session[110545]: error: maximum authentication attempts exceeded for invalid user test1 from 98.191.229.175 port 36532 ssh2 [preauth]
+Jan 05 22:22:05 ip-10-33-11-97.us-west-2.compute.internal sshd-session[110547]: error: maximum authentication attempts exceeded for invalid user test1 from 98.191.229.175 port 36940 ssh2 [preauth]
+Jan 05 22:22:08 ip-10-33-11-97.us-west-2.compute.internal sshd-session[110553]: error: maximum authentication attempts exceeded for invalid user test2 from 98.191.229.175 port 37788 ssh2 [preauth]
+Jan 05 22:22:09 ip-10-33-11-97.us-west-2.compute.internal sshd-session[110555]: error: maximum authentication attempts exceeded for invalid user test2 from 98.191.229.175 port 38370 ssh2 [preauth]
+Jan 05 22:22:12 ip-10-33-11-97.us-west-2.compute.internal sshd-session[110559]: error: maximum authentication attempts exceeded for invalid user ubuntu from 98.191.229.175 port 39254 ssh2 [preauth]
+Jan 05 22:22:13 ip-10-33-11-97.us-west-2.compute.internal sshd-session[110561]: error: maximum authentication attempts exceeded for invalid user ubuntu from 98.191.229.175 port 39628 ssh2 [preauth]
+Jan 06 12:26:56 ip-10-33-11-97.us-west-2.compute.internal sshd-session[113861]: error: kex_exchange_identification: read: Connection reset by peer
+Jan 06 21:48:06 ip-10-33-11-97.us-west-2.compute.internal sshd[855]: error: beginning MaxStartups throttling
+Jan 07 13:46:23 ip-10-33-11-97.us-west-2.compute.internal sshd-session[120359]: error: maximum authentication attempts exceeded for root from 83.227.125.172 port 43058 ssh2 [preauth]
+Jan 07 13:46:28 ip-10-33-11-97.us-west-2.compute.internal sshd-session[120361]: error: maximum authentication attempts exceeded for root from 83.227.125.172 port 59184 ssh2 [preauth]
+Jan 07 13:46:34 ip-10-33-11-97.us-west-2.compute.internal sshd-session[120365]: error: maximum authentication attempts exceeded for root from 83.227.125.172 port 59190 ssh2 [preauth]
+Jan 07 13:46:44 ip-10-33-11-97.us-west-2.compute.internal sshd-session[120371]: error: maximum authentication attempts exceeded for invalid user admin from 83.227.125.172 port 33432 ssh2 [preauth]
+Jan 07 13:46:50 ip-10-33-11-97.us-west-2.compute.internal sshd-session[120373]: error: maximum authentication attempts exceeded for invalid user admin from 83.227.125.172 port 44938 ssh2 [preauth]
+Jan 07 13:47:00 ip-10-33-11-97.us-west-2.compute.internal sshd-session[120377]: error: maximum authentication attempts exceeded for invalid user oracle from 83.227.125.172 port 44628 ssh2 [preauth]
+Jan 07 13:47:05 ip-10-33-11-97.us-west-2.compute.internal sshd-session[120379]: error: maximum authentication attempts exceeded for invalid user oracle from 83.227.125.172 port 34918 ssh2 [preauth]
+Jan 07 13:47:15 ip-10-33-11-97.us-west-2.compute.internal sshd-session[120386]: error: maximum authentication attempts exceeded for invalid user usuario from 83.227.125.172 port 58830 ssh2 [preauth]
+Jan 07 13:47:22 ip-10-33-11-97.us-west-2.compute.internal sshd-session[120388]: error: maximum authentication attempts exceeded for invalid user usuario from 83.227.125.172 port 58840 ssh2 [preauth]
+Jan 07 13:47:32 ip-10-33-11-97.us-west-2.compute.internal sshd-session[120392]: error: maximum authentication attempts exceeded for invalid user test from 83.227.125.172 port 44856 ssh2 [preauth]
+Jan 07 13:47:37 ip-10-33-11-97.us-west-2.compute.internal sshd-session[120396]: error: maximum authentication attempts exceeded for invalid user test from 83.227.125.172 port 59446 ssh2 [preauth]
+Jan 07 13:47:47 ip-10-33-11-97.us-west-2.compute.internal sshd-session[120400]: error: maximum authentication attempts exceeded for invalid user user from 83.227.125.172 port 53556 ssh2 [preauth]
+Jan 07 13:47:54 ip-10-33-11-97.us-west-2.compute.internal sshd-session[120404]: error: maximum authentication attempts exceeded for invalid user user from 83.227.125.172 port 53558 ssh2 [preauth]
+Jan 07 13:48:06 ip-10-33-11-97.us-west-2.compute.internal sshd-session[120408]: error: maximum authentication attempts exceeded for invalid user ftpuser from 83.227.125.172 port 52788 ssh2 [preauth]
+Jan 07 13:48:12 ip-10-33-11-97.us-west-2.compute.internal sshd-session[120410]: error: maximum authentication attempts exceeded for invalid user ftpuser from 83.227.125.172 port 47240 ssh2 [preauth]
+Jan 07 13:48:23 ip-10-33-11-97.us-west-2.compute.internal sshd-session[120414]: error: maximum authentication attempts exceeded for invalid user test1 from 83.227.125.172 port 32884 ssh2 [preauth]
+Jan 07 13:48:29 ip-10-33-11-97.us-west-2.compute.internal sshd-session[120418]: error: maximum authentication attempts exceeded for invalid user test1 from 83.227.125.172 port 35664 ssh2 [preauth]
+Jan 07 13:48:38 ip-10-33-11-97.us-west-2.compute.internal sshd-session[120426]: error: maximum authentication attempts exceeded for invalid user test2 from 83.227.125.172 port 59210 ssh2 [preauth]
+Jan 07 13:48:44 ip-10-33-11-97.us-west-2.compute.internal sshd-session[120428]: error: maximum authentication attempts exceeded for invalid user test2 from 83.227.125.172 port 59214 ssh2 [preauth]
+Jan 07 13:48:54 ip-10-33-11-97.us-west-2.compute.internal sshd-session[120432]: error: maximum authentication attempts exceeded for invalid user ubuntu from 83.227.125.172 port 52812 ssh2 [preauth]
+Jan 07 13:49:00 ip-10-33-11-97.us-west-2.compute.internal sshd-session[120438]: error: maximum authentication attempts exceeded for invalid user ubuntu from 83.227.125.172 port 34490 ssh2 [preauth]
+Jan 08 08:57:43 ip-10-33-11-97.us-west-2.compute.internal sshd-session[124797]: fatal: userauth_pubkey: parse publickey packet: incomplete message [preauth]
+Jan 08 18:33:27 ip-10-33-11-97.us-west-2.compute.internal sshd-session[127360]: error: kex_exchange_identification: read: Connection reset by peer
+Jan 08 20:05:47 ip-10-33-11-97.us-west-2.compute.internal sshd-session[127691]: fatal: userauth_pubkey: parse publickey packet: incomplete message [preauth]
+Jan 08 21:34:55 ip-10-33-11-97.us-west-2.compute.internal sshd-session[128017]: error: kex_exchange_identification: read: Connection reset by peer
+Jan 08 22:49:04 ip-10-33-11-97.us-west-2.compute.internal systemd[1]: Failed to start dnf-makecache.service - dnf makecache.
+Jan 09 18:25:11 ip-10-33-11-97.us-west-2.compute.internal sshd-session[132616]: error: kex_exchange_identification: read: Connection reset by peer
+Jan 09 23:32:41 ip-10-33-11-97.us-west-2.compute.internal sshd-session[133741]: error: kex_exchange_identification: read: Connection reset by peer
+Jan 10 13:21:59 ip-10-33-11-97.us-west-2.compute.internal sshd-session[136727]: error: maximum authentication attempts exceeded for root from 194.132.223.224 port 41484 ssh2 [preauth]
+Jan 10 13:22:02 ip-10-33-11-97.us-west-2.compute.internal sshd-session[136729]: error: maximum authentication attempts exceeded for root from 194.132.223.224 port 41922 ssh2 [preauth]
+Jan 10 13:22:06 ip-10-33-11-97.us-west-2.compute.internal sshd-session[136731]: error: maximum authentication attempts exceeded for root from 194.132.223.224 port 42280 ssh2 [preauth]
+Jan 10 13:22:11 ip-10-33-11-97.us-west-2.compute.internal sshd-session[136735]: error: maximum authentication attempts exceeded for invalid user admin from 194.132.223.224 port 42904 ssh2 [preauth]
+Jan 10 13:22:14 ip-10-33-11-97.us-west-2.compute.internal sshd-session[136737]: error: maximum authentication attempts exceeded for invalid user admin from 194.132.223.224 port 43290 ssh2 [preauth]
+Jan 10 13:22:19 ip-10-33-11-97.us-west-2.compute.internal sshd-session[136741]: error: maximum authentication attempts exceeded for invalid user oracle from 194.132.223.224 port 43920 ssh2 [preauth]
+Jan 10 13:22:22 ip-10-33-11-97.us-west-2.compute.internal sshd-session[136743]: error: maximum authentication attempts exceeded for invalid user oracle from 194.132.223.224 port 44292 ssh2 [preauth]
+Jan 10 13:22:28 ip-10-33-11-97.us-west-2.compute.internal sshd-session[136747]: error: maximum authentication attempts exceeded for invalid user usuario from 194.132.223.224 port 45042 ssh2 [preauth]
+Jan 10 13:22:31 ip-10-33-11-97.us-west-2.compute.internal sshd-session[136749]: error: maximum authentication attempts exceeded for invalid user usuario from 194.132.223.224 port 45428 ssh2 [preauth]
+Jan 10 13:22:36 ip-10-33-11-97.us-west-2.compute.internal sshd-session[136753]: error: maximum authentication attempts exceeded for invalid user test from 194.132.223.224 port 46060 ssh2 [preauth]
+Jan 10 13:22:39 ip-10-33-11-97.us-west-2.compute.internal sshd-session[136755]: error: maximum authentication attempts exceeded for invalid user test from 194.132.223.224 port 46438 ssh2 [preauth]
+Jan 10 13:22:44 ip-10-33-11-97.us-west-2.compute.internal sshd-session[136759]: error: maximum authentication attempts exceeded for invalid user user from 194.132.223.224 port 47024 ssh2 [preauth]
+Jan 10 13:22:48 ip-10-33-11-97.us-west-2.compute.internal sshd-session[136761]: error: maximum authentication attempts exceeded for invalid user user from 194.132.223.224 port 47374 ssh2 [preauth]
+Jan 10 13:22:53 ip-10-33-11-97.us-west-2.compute.internal sshd-session[136768]: error: maximum authentication attempts exceeded for invalid user ftpuser from 194.132.223.224 port 48086 ssh2 [preauth]
+Jan 10 13:22:57 ip-10-33-11-97.us-west-2.compute.internal sshd-session[136770]: error: maximum authentication attempts exceeded for invalid user ftpuser from 194.132.223.224 port 48428 ssh2 [preauth]
+Jan 10 13:23:02 ip-10-33-11-97.us-west-2.compute.internal sshd-session[136785]: error: maximum authentication attempts exceeded for invalid user test1 from 194.132.223.224 port 49120 ssh2 [preauth]
+Jan 10 13:23:05 ip-10-33-11-97.us-west-2.compute.internal sshd-session[136787]: error: maximum authentication attempts exceeded for invalid user test1 from 194.132.223.224 port 49472 ssh2 [preauth]
+Jan 10 13:23:10 ip-10-33-11-97.us-west-2.compute.internal sshd-session[136792]: error: maximum authentication attempts exceeded for invalid user test2 from 194.132.223.224 port 50066 ssh2 [preauth]
+Jan 10 13:23:14 ip-10-33-11-97.us-west-2.compute.internal sshd-session[136794]: error: maximum authentication attempts exceeded for invalid user test2 from 194.132.223.224 port 50388 ssh2 [preauth]
+Jan 10 13:23:20 ip-10-33-11-97.us-west-2.compute.internal sshd-session[136798]: error: maximum authentication attempts exceeded for invalid user ubuntu from 194.132.223.224 port 51072 ssh2 [preauth]
+Jan 10 13:23:23 ip-10-33-11-97.us-west-2.compute.internal sshd-session[136800]: error: maximum authentication attempts exceeded for invalid user ubuntu from 194.132.223.224 port 51490 ssh2 [preauth]
+Jan 10 15:41:58 ip-10-33-11-97.us-west-2.compute.internal sshd-session[137530]: error: kex_exchange_identification: read: Connection reset by peer
+Jan 10 22:54:45 ip-10-33-11-97.us-west-2.compute.internal sshd-session[139133]: error: kex_exchange_identification: read: Connection reset by peer
+Jan 11 12:11:08 ip-10-33-11-97.us-west-2.compute.internal sshd-session[142050]: error: kex_exchange_identification: read: Connection reset by peer
+Jan 11 15:40:57 ip-10-33-11-97.us-west-2.compute.internal sshd-session[142945]: error: kex_exchange_identification: read: Connection reset by peer
+Jan 11 19:51:27 ip-10-33-11-97.us-west-2.compute.internal sshd-session[143919]: error: kex_exchange_identification: read: Connection reset by peer
+Jan 11 22:47:01 ip-10-33-11-97.us-west-2.compute.internal sshd-session[144609]: error: kex_exchange_identification: read: Connection reset by peer
+Jan 12 07:26:46 ip-10-33-11-97.us-west-2.compute.internal sshd-session[146534]: error: kex_exchange_identification: read: Connection reset by peer
+Jan 12 10:14:55 ip-10-33-11-97.us-west-2.compute.internal sshd-session[147149]: error: maximum authentication attempts exceeded for root from 58.209.253.249 port 11604 ssh2 [preauth]
+Jan 12 10:15:05 ip-10-33-11-97.us-west-2.compute.internal sshd-session[147151]: error: maximum authentication attempts exceeded for root from 58.209.253.249 port 11669 ssh2 [preauth]
+Jan 12 10:15:12 ip-10-33-11-97.us-west-2.compute.internal sshd-session[147154]: error: maximum authentication attempts exceeded for root from 58.209.253.249 port 11744 ssh2 [preauth]
+Jan 12 10:15:27 ip-10-33-11-97.us-west-2.compute.internal sshd-session[147158]: error: maximum authentication attempts exceeded for invalid user admin from 58.209.253.249 port 11860 ssh2 [preauth]
+Jan 12 10:15:35 ip-10-33-11-97.us-west-2.compute.internal sshd-session[147160]: error: maximum authentication attempts exceeded for invalid user admin from 58.209.253.249 port 11936 ssh2 [preauth]
+Jan 12 10:15:50 ip-10-33-11-97.us-west-2.compute.internal sshd-session[147166]: error: maximum authentication attempts exceeded for invalid user oracle from 58.209.253.249 port 10061 ssh2 [preauth]
+Jan 12 10:16:00 ip-10-33-11-97.us-west-2.compute.internal sshd-session[147168]: error: maximum authentication attempts exceeded for invalid user oracle from 58.209.253.249 port 10131 ssh2 [preauth]
+Jan 12 10:16:15 ip-10-33-11-97.us-west-2.compute.internal sshd-session[147172]: error: maximum authentication attempts exceeded for invalid user usuario from 58.209.253.249 port 10276 ssh2 [preauth]
+Jan 12 10:16:23 ip-10-33-11-97.us-west-2.compute.internal sshd-session[147174]: error: maximum authentication attempts exceeded for invalid user usuario from 58.209.253.249 port 10353 ssh2 [preauth]
+Jan 12 10:16:37 ip-10-33-11-97.us-west-2.compute.internal sshd-session[147180]: error: maximum authentication attempts exceeded for invalid user test from 58.209.253.249 port 10481 ssh2 [preauth]
+Jan 12 10:16:45 ip-10-33-11-97.us-west-2.compute.internal sshd-session[147182]: error: maximum authentication attempts exceeded for invalid user test from 58.209.253.249 port 10552 ssh2 [preauth]
+Jan 12 10:16:59 ip-10-33-11-97.us-west-2.compute.internal sshd-session[147186]: error: maximum authentication attempts exceeded for invalid user user from 58.209.253.249 port 10665 ssh2 [preauth]
+Jan 12 10:17:07 ip-10-33-11-97.us-west-2.compute.internal sshd-session[147188]: error: maximum authentication attempts exceeded for invalid user user from 58.209.253.249 port 10743 ssh2 [preauth]
+Jan 12 10:17:23 ip-10-33-11-97.us-west-2.compute.internal sshd-session[147193]: error: maximum authentication attempts exceeded for invalid user ftpuser from 58.209.253.249 port 10864 ssh2 [preauth]
+Jan 12 10:17:29 ip-10-33-11-97.us-west-2.compute.internal sshd-session[147195]: error: maximum authentication attempts exceeded for invalid user ftpuser from 58.209.253.249 port 10941 ssh2 [preauth]
+Jan 12 10:17:46 ip-10-33-11-97.us-west-2.compute.internal sshd-session[147203]: error: maximum authentication attempts exceeded for invalid user test1 from 58.209.253.249 port 11089 ssh2 [preauth]
+Jan 12 10:17:53 ip-10-33-11-97.us-west-2.compute.internal sshd-session[147205]: error: maximum authentication attempts exceeded for invalid user test1 from 58.209.253.249 port 11157 ssh2 [preauth]
+Jan 12 10:18:08 ip-10-33-11-97.us-west-2.compute.internal sshd-session[147209]: error: maximum authentication attempts exceeded for invalid user test2 from 58.209.253.249 port 11278 ssh2 [preauth]
+Jan 12 10:18:15 ip-10-33-11-97.us-west-2.compute.internal sshd-session[147219]: error: maximum authentication attempts exceeded for invalid user test2 from 58.209.253.249 port 11351 ssh2 [preauth]
+Jan 12 10:18:26 ip-10-33-11-97.us-west-2.compute.internal sshd-session[147223]: error: maximum authentication attempts exceeded for invalid user ubuntu from 58.209.253.249 port 11455 ssh2 [preauth]
+Jan 12 10:18:34 ip-10-33-11-97.us-west-2.compute.internal sshd-session[147226]: error: maximum authentication attempts exceeded for invalid user ubuntu from 58.209.253.249 port 11509 ssh2 [preauth]
+Jan 12 13:14:10 ip-10-33-11-97.us-west-2.compute.internal sshd-session[147936]: error: kex_exchange_identification: read: Connection reset by peer
+Jan 13 09:58:09 ip-10-33-11-97.us-west-2.compute.internal sshd-session[153407]: error: kex_exchange_identification: read: Connection reset by peer
